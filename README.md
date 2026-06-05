@@ -27,3 +27,4 @@ Licencia
 
 Este proyecto es para fines de práctica y aprendizaje.
 ```
+Aplicación orientada a arquitectura moderna y microservicios.
